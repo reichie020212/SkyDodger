@@ -2,14 +2,14 @@
 
 ## What this repo is
 
-Sky Dodger is a Flappy-Bird-style web game. The production app
+Sky Dodger is a one-tap side-scrolling dodge game. The production app
 (Next.js 14 App Router + TypeScript + Prisma + NextAuth v5 + Recharts
 + AdSense) is the working tree at the root; the original HTML/React
 prototype lives in [`legacy/`](./legacy/) as the immutable design
 reference.
 
-The eight-phase port specified in
-[`CLAUDE_CODE_PROMPT.md`](./CLAUDE_CODE_PROMPT.md) and
+The eight-phase port specified in the original brief
+(`CLAUDE_CODE_PROMPT.md`, kept locally, not in the public repo) and
 [`BLUEPRINT.md`](./BLUEPRINT.md) is **complete**. Future work is
 iteration: bug fixes, polish, additional features, performance
 tuning. There is no remaining "phase" backlog to follow.
@@ -20,7 +20,7 @@ tuning. There is no remaining "phase" backlog to follow.
 | --- | --- |
 | How do I run / deploy this? | [`DEPLOY.md`](./DEPLOY.md) |
 | What's the high-level shape? | [`README.md`](./README.md) |
-| What were the original spec + decisions? | [`CLAUDE_CODE_PROMPT.md`](./CLAUDE_CODE_PROMPT.md), [`BLUEPRINT.md`](./BLUEPRINT.md) |
+| What were the original spec + decisions? | `CLAUDE_CODE_PROMPT.md` (the original brief; kept locally, not in the public repo), [`BLUEPRINT.md`](./BLUEPRINT.md) |
 | What does the prototype look like? | [`legacy/`](./legacy/) — read but don't import |
 
 ## Workflow rules

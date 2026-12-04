@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Sky Dodger — fly, dodge, climb the leaderboard",
   description:
-    "A Flappy-Bird-style web game with persistent leaderboards, badges, and four difficulty modes.",
+    "A one-tap side-scrolling dodge game with persistent leaderboards, badges, and four difficulty modes.",
 };
 
 export default function RootLayout({

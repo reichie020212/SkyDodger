@@ -42,3 +42,6 @@ npm-debug.log*
 pnpm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Original brief exported from Claude Design: kept locally, not published
+CLAUDE_CODE_PROMPT.md

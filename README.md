@@ -1,7 +1,7 @@
 # Sky Dodger
 
-A Flappy-Bird-style web game with persistent leaderboards, badges, and
-four difficulty modes. Built on Next.js 14 (App Router), TypeScript,
+A one-tap side-scrolling dodge game with persistent leaderboards,
+badges, and four difficulty modes. Built on Next.js 14 (App Router), TypeScript,
 Prisma + Vercel Postgres, NextAuth v5 (Google OAuth), Recharts, and
 Google AdSense.
 
@@ -9,7 +9,6 @@ Google AdSense.
 | --- | --- |
 | [`DEPLOY.md`](./DEPLOY.md) | Setup for local + production, env vars, Google OAuth + AdSense walkthroughs, troubleshooting |
 | [`BLUEPRINT.md`](./BLUEPRINT.md) | The architect's per-phase implementation plan (historical, but useful for orientation) |
-| [`CLAUDE_CODE_PROMPT.md`](./CLAUDE_CODE_PROMPT.md) | The original spec — API contracts, anti-cheat rules, acceptance criteria |
 | [`legacy/`](./legacy/) | The HTML/React prototype the production app was ported from. Immutable design reference; do not import from it |
 
 ## Quickstart (anonymous play, no setup)

@@ -49,7 +49,7 @@ export default function OpenGraphImage() {
               maxWidth: 820,
             }}
           >
-            A flappy-bird-style web game with persistent leaderboards,
+            A one-tap side-scrolling dodge game with persistent leaderboards,
             badges, and four difficulty modes.
           </div>
         </div>

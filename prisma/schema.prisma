@@ -1,6 +1,6 @@
 // Sky Dodger — Prisma schema
-// See CLAUDE_CODE_PROMPT.md for the canonical spec; this file is the
-// implementation. Connects to Vercel Postgres via the pooled URL
+// The original spec (CLAUDE_CODE_PROMPT.md) is kept locally, not in the
+// repo; this file is the implementation. Connects to Vercel Postgres via the pooled URL
 // (POSTGRES_PRISMA_URL) and a direct URL for migrations.
 
 generator client {

@@ -36,7 +36,7 @@ const TODAY = seedScores(20, 140);
 const CURRENT_USER = {
   id: 'me',
   name: 'Mira K.',
-  email: 'mira.k@gmail.com',
+  email: 'mira.k@example.com',
   joinedAt: Date.now() - 1000 * 60 * 60 * 24 * 47,
   avatarHue: 22,
 };

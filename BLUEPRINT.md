@@ -1,7 +1,7 @@
 # Sky Dodger Implementation Blueprint
 
 > Architect: Gemini · Executor: Claude Code · Owner: Red
-> Source brief: [`CLAUDE_CODE_PROMPT.md`](./CLAUDE_CODE_PROMPT.md)
+> Source brief: `CLAUDE_CODE_PROMPT.md` (kept locally, not in the public repo)
 > Workflow rules: [`CLAUDE.md`](./CLAUDE.md), [`GEMINI.md`](./GEMINI.md)
 
 ## 0. Scaffold

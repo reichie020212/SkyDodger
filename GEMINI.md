@@ -19,7 +19,7 @@ requirements emerge, and judgment calls when Claude hits ambiguity.
 
 ## What this repo is
 
-Sky Dodger is a Flappy-Bird-style web game. The production app is at
+Sky Dodger is a one-tap side-scrolling dodge game. The production app is at
 the repo root (Next.js 14 App Router + TypeScript + Prisma + NextAuth
 v5 + Recharts + AdSense). The original HTML/React prototype lives in
 [`legacy/`](./legacy/) as the immutable design reference.
@@ -30,7 +30,7 @@ v5 + Recharts + AdSense). The original HTML/React prototype lives in
 | --- | --- |
 | How do I run / deploy? | [`DEPLOY.md`](./DEPLOY.md) |
 | What's the high-level shape? | [`README.md`](./README.md) |
-| What was the original spec? | [`CLAUDE_CODE_PROMPT.md`](./CLAUDE_CODE_PROMPT.md) |
+| What was the original spec? | `CLAUDE_CODE_PROMPT.md` (the original brief; kept locally, not in the public repo) |
 | What did we ship and decide? | [`BLUEPRINT.md`](./BLUEPRINT.md) |
 
 When asked to make a design or schema decision, ground it in the
@@ -47,7 +47,7 @@ unless Red explicitly says otherwise.
 ### When Red asks for a plan
 - Reference exact files, exact functions, exact field names. Don't
   hand-wave.
-- If `CLAUDE_CODE_PROMPT.md` already specifies it (schema, API shape,
+- If `CLAUDE_CODE_PROMPT.md` (local only) already specifies it (schema, API shape,
   env vars), point Claude at the relevant section — don't re-derive.
 - Call out trade-offs Red should make a call on rather than silently
   picking. Red prefers seeing options.
